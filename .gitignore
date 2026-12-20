@@ -1,0 +1,21 @@
+# Сборки APK и рядом лежащие файлы подписи не храним в Git.
+# Готовый APK публикуется в GitHub Releases.
+*.apk
+*.idsig
+*.keystore
+*.jks
+
+# Python
+__pycache__/
+*.pyc
+
+# Старая веб-демо-оболочка (не входит в Android-приложение)
+/index.html
+/assets/
+/manifest.webmanifest
+/sw.js
+/serve.py
+/start.sh
+/lolicode-demo.html
+/build_standalone.py
+/hello.txt
